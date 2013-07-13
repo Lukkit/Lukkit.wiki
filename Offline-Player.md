@@ -1,6 +1,6 @@
 More information: [Bukkit JavaDocs](http://jd.bukkit.org/dev/apidocs/org/bukkit/OfflinePlayer.html)
 
-Extends: [Server Operator](Server-Operator)
+**Extends:** [Server Operator](Server-Operator)
 
 Returns | Function | Description | Version
 ------- | -------- | ----------- | :-----:
