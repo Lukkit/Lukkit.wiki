@@ -1,2 +1,2 @@
 ### Beginner
- * [Hello World](Tutorial:-Hello-World)
+ * [Hello World](Hello-World)
