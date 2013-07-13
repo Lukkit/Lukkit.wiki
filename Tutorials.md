@@ -1,2 +1,2 @@
 ### Beginner
- * [First Lua Plugin](first-lua-plugin)
+ * [Hello World](Tutorial:-Hello-World)
