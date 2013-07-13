@@ -16,3 +16,6 @@ server.broadcast("Hello, world!")
 
 ### Step 3: Running the code
 If you haven't already, boot up the server and then login using your client. Make sure you are op and run the command `/lukkit reload`. This will reload the plugins. You should see the message in your client!
+
+### Where now?
+You can check out the [documentation](https://github.com/unwrittenfun/Lukkit/wiki) to find out what other methods are available.
