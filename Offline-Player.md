@@ -1,3 +1,5 @@
+More information: [Bukkit JavaDocs](http://jd.bukkit.org/dev/apidocs/org/bukkit/OfflinePlayer.html)
+
 Returns | Function | Description | Version
 ------- | -------- | ----------- | :-----:
 **number** x, y, z | offlinePlayer:getBedSpawnLocation() | Gets the coordinates where the player will spawn at their bed, null if they have not slept in one or their current bed spawn is invalid. | +0.4.0
