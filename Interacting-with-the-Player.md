@@ -18,7 +18,7 @@ Another way is with `server.matchPlayer`. This allows you to find a player witho
 player = server.matchPlayer("unwritten")[1]
 ```
 
-#### Step 2b: Sending the user a message
+#### Step 2b: Sending the player a message
 Once you have a player object then sending them a message is trivial.
 ```lua
 -- Remember the ':' between player and the method name, otherwise you'll get an error
