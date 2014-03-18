@@ -6,7 +6,7 @@ Global | Description
 `bukkit` | Short cut to [org.bukkit.Bukkit](http://jd.bukkit.org/rb/apidocs/org/bukkit/Bukkit.html)
 `lukkit` | Gives access to lukkit-specific commands ([docs](Lukkit-Global)).
 `events` | Used to add events to ([docs](Events)).
-`server` | Get the server instance ([docs](http://jd.bukkit.org/rb/apidocs/src-html/org/bukkit/Server.html)).
+`server` | Get the server instance ([docs](http://jd.bukkit.org/rb/apidocs/org/bukkit/Server.html)).
 `format` | Short cut to [org.bukkit.ChatColor](http://jd.bukkit.org/rb/apidocs/org/bukkit/ChatColor.html)
 `material` | Short cut to [org.bukkit.Material](http://jd.bukkit.org/rb/apidocs/org/bukkit/Material.html)
 
