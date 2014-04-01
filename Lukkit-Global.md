@@ -1,2 +1,2 @@
-## Commands
+## Functions
 * addCommand
