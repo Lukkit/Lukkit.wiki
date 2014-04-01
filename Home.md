@@ -1,4 +1,4 @@
-# Lukkit v1.0-alpha1
+# Lukkit v1.0-alpha3
 
 ## Globals
 Global | Description
@@ -13,7 +13,9 @@ Global | Description
 ## Convenience Functions
 Function | Description
 --- | ---
-`tableFromList(list)` | Convert lists returned from java methods, to lua tables.
+`tableFromList(list)` | Convert ArrayLists returned from Java methods, to Lua tables.
+`tableFromArray(list)` | Convert arrays returned from java methods, to Lua tables.
 `stringOf(object)` | Get the string value of any object.
 `broadcast(message)` | Shortcut for `server:broadcastMessage(message)`. Sends a message to everyone on the server.
-`luajava.bindClass(className)` | Bind a java class for use in lua. E.g. `material = luajava.bindClass("org.bukkit.Material")`
+`luajava.bindClass(className)` | Bind a Java class for use in Lua. E.g. `material = luajava.bindClass("org.bukkit.Material")`
+`luajava.newInstance(className)` | Creata a new instance of a Java class for use in Lua. E.g. `stack = luajava.bindClass("org.bukkit.inventory.ItemStack", material.STONE)`
