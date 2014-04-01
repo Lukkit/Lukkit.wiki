@@ -18,4 +18,4 @@ Function | Description
 `stringOf(object)` | Get the string value of any object.
 `broadcast(message)` | Shortcut for `server:broadcastMessage(message)`. Sends a message to everyone on the server.
 `luajava.bindClass(className)` | Bind a Java class for use in Lua. E.g. `material = luajava.bindClass("org.bukkit.Material")`
-`luajava.newInstance(className)` | Creata a new instance of a Java class for use in Lua. E.g. `stack = luajava.bindClass("org.bukkit.inventory.ItemStack", material.STONE)`
+`luajava.newInstance(className)` | Creata a new instance of a Java class for use in Lua. E.g. `stack = luajava.newInstance("org.bukkit.inventory.ItemStack", material.STONE)`
