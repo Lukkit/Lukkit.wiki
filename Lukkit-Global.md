@@ -1,6 +1,7 @@
 ## Functions
 * [addCommand](#lukkitaddcommand)
 * [async](#lukkitasync)
+* [itemStack](#lukkititemstack)
 
 ## Usage
 ### lukkit.addCommand
@@ -25,4 +26,11 @@ lukkit.async("test", function(thread)
   broadcast("2")
 end)
 broadcast("3")
+```
+
+### lukkit.itemStack
+Create a new instance of an ItemStack
+lukkit.itemStack([_Material_ **itemMaterial**], [_number_ **amount**])
+```lua
+local stack = lukkit.itemStack(material.BLAZE_ROD, 5)
 ```
