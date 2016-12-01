@@ -1,4 +1,4 @@
-As of Lukkit 1.2 pre-release, there are two permission nodes associated with Lukkit.
+As of Lukkit 1.1.2 pre-release, there are two permission nodes associated with Lukkit.
 
 Permission | Description
 --- | ---
