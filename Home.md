@@ -1,4 +1,4 @@
-# Lukkit v1.0-alpha4
+# Lukkit v1.1.3
 
 ## Writing a plugin
 You have two options for plugins in Lukkit. You can have one file and simply place it in the plugins/Lukkit folder, alternatively you can make a more complex plugin by creating a subfolder in plugins/Lukkit and creating a file called main.lua. In main.lua you need to call [lukkit.addPlugin](Lukkit-Global#lukkitaddplugin) to register your plugin. The benefit of the more complex plugin is it allows you to group your code and you can include specific files whenever you choose.
