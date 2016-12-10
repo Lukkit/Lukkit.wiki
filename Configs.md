@@ -1,4 +1,3 @@
-# Configs
 Configs are an important part in plugins. You may not need one for your project, but larger plugins will most likely require a config for some reason or another.
 
 ## How to use Lukkit configs
