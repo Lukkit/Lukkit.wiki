@@ -13,7 +13,7 @@ Method | Description
 `set(key, value)` | Sets the value of the specified key. 
 `setDefault(key, value)` | Sets the default value for a key if it doesn't exist in the config.
 `get(key)` | Returns the value of the given key.
-`clear()` | Clears the value of the specified key.
+`clear(key)` | Clears the value of the specified key.
 
 ## Examples
 
