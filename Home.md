@@ -1,7 +1,8 @@
 # Lukkit v1.1.3
 
 ## Writing a plugin
-You have two options for plugins in Lukkit. You can have one file and simply place it in the plugins/Lukkit folder, alternatively you can make a more complex plugin by creating a subfolder in plugins/Lukkit and creating a file called main.lua. In main.lua you need to call [lukkit.addPlugin](Lukkit-Global#lukkitaddplugin) to register your plugin. The benefit of the more complex plugin is it allows you to group your code and you can include specific files whenever you choose.
+Lukkit provides two options for plugins - single file plugins or subfolder plugins for more complex operations. 
+Single file plugins exist in the ``Lukkit`` data folder. The filename can be whatever you desire, there really is no format. Heck, ``notaplugin.lua`` could work.. As for the subfolder plugins, they are used by creating a directory in the Lukkit data folder. Your main plugin file must be named ``main.lua`` and contain a call to ``lukkit.addPlugin()`` [link](https://github.com/jammehcow/Lukkit/wiki/Lukkit-Global#lukkitaddplugin). More information for subfolder plugins can be found at the example [here](https://github.com/jammehcow/Lukkit/tree/master/sandbox/plugins/Lukkit/ExamplePlugin)
 
 ## Globals
 Global | Description
@@ -16,9 +17,9 @@ Global | Description
 ## Convenience Functions
 Function | Description
 --- | ---
-`tableFromList(list)` | Convert ArrayLists returned from Java methods, to Lua tables.
-`tableFromArray(list)` | Convert arrays returned from java methods, to Lua tables.
+`tableFromList(list)` | Convert ArrayLists returned from Java methods to Lua tables.
+`tableFromArray(list)` | Convert arrays returned from java methods to Lua tables.
 `stringOf(object)` | Get the string value of any object.
 `broadcast(message)` | Shortcut for `server:broadcastMessage(message)`. Sends a message to everyone on the server.
 `luajava.bindClass(className)` | Bind a Java class for use in Lua. E.g. `material = luajava.bindClass("org.bukkit.Material")`
-`luajava.newInstance(className)` | Creata a new instance of a Java class for use in Lua. E.g. `stack = luajava.newInstance("org.bukkit.inventory.ItemStack", material.STONE)`
+`luajava.newInstance(className)` | Create a new instance of a Java class for use in Lua. E.g. `stack = luajava.newInstance("org.bukkit.inventory.ItemStack", material.STONE)`
