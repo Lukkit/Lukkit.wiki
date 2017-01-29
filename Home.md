@@ -2,7 +2,7 @@
 
 ## Writing a plugin
 Lukkit provides two options for plugins - single file plugins or subfolder plugins for more complex operations. 
-Single file plugins exist in the ``Lukkit`` data folder. The filename can be whatever you desire, there really is no format. Heck, ``notaplugin.lua`` could work.. As for the subfolder plugins, they are used by creating a directory in the Lukkit data folder. Your main plugin file must be named ``main.lua`` and contain a call to ``lukkit.addPlugin()`` [link](https://github.com/jammehcow/Lukkit/wiki/Lukkit-Global#lukkitaddplugin). More information for subfolder plugins can be found at the example [here](https://github.com/jammehcow/Lukkit/tree/master/sandbox/plugins/Lukkit/ExamplePlugin)
+Single file plugins exist in the ``Lukkit`` data folder. The filename can be whatever you desire, there really is no format. Heck, ``notaplugin.lua`` could work.. As for the subfolder plugins, they are used by creating a directory in the Lukkit data folder. Your main plugin file must be named ``main.lua`` and contain a call to ``lukkit.addPlugin()``[link](https://github.com/jammehcow/Lukkit/wiki/Lukkit-Global#lukkitaddplugin). More information for subfolder plugins can be found at the example [here](https://github.com/jammehcow/Lukkit/tree/master/sandbox/plugins/Lukkit/ExamplePlugin)
 
 ## Globals
 Global | Description
