@@ -7,12 +7,12 @@ Single file plugins exist in the ``Lukkit`` data folder. The filename can be wha
 ## Globals
 Global | Description
 --- | ---
-`bukkit` | Short cut to [org.bukkit.Bukkit](http://jd.bukkit.org/rb/apidocs/org/bukkit/Bukkit.html)
+`bukkit` | Short cut to [org.bukkit.Bukkit](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Bukkit.html)
 `lukkit` | Gives access to lukkit-specific commands ([docs](Lukkit-Global)).
 `events` | Used to add events to ([docs](Events)).
-`server` | Get the server instance ([docs](http://jd.bukkit.org/rb/apidocs/org/bukkit/Server.html)).
-`format` | Shortcut to [org.bukkit.ChatColor](http://jd.bukkit.org/rb/apidocs/org/bukkit/ChatColor.html)
-`material` | Shortcut to [org.bukkit.Material](http://jd.bukkit.org/rb/apidocs/org/bukkit/Material.html)
+`server` | Get the server instance ([docs](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Server.html)).
+`format` | Shortcut to [org.bukkit.ChatColor](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/ChatColor.html)
+`material` | Shortcut to [org.bukkit.Material](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 ## Convenience Functions
 Function | Description
