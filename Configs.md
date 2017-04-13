@@ -28,7 +28,7 @@ local Logging = lukkit.addPlugin( "Logging", "v1.0.1", function( plugin )
   plugin.onEnable(
     function()
       plugin.print("This section creates the default configuration")
-      plugin.config.setDefault("config.enable", false ) -- This means that, by default, this plugin is disabled.
+      plugin.config.setDefault("config.logging", false ) -- This means that, by default, this plugin is disabled.
       plugin.config.save()
     end
   )
@@ -62,7 +62,7 @@ local Logging = lukkit.addPlugin( "Logging", "v1.0.1", function( plugin )
     end
   )
 
-  events.add("asyncPlayerJoin", function(event)
+  events.add("playerJoin", function(event)
     local player = event:getPlayer()
     if plugin.config.get("config.logging") == true then
     -- This one will not be overridden on subsequent connections, good for saving a first join time
