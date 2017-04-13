@@ -10,12 +10,12 @@ For this tutorial I'm going to name my file `playerFun.lua`.
 There are a few ways that we can retrieve player data. One of these ways is by username, for example:
 ```lua
 -- Get the player by username, using the method 'getPlayer' on the server object
-player = server.getPlayer("unwrittenfun")
+player = server:getPlayer("unwrittenfun")
 ```
-Another way is with `server.matchPlayer`. This allows you to find a player without having typed their full username, useful for auto-completing user input. It returns a list of matched players.
+Another way is with `server:matchPlayer`. This allows you to find a player without having typed their full username, useful for auto-completing user input. It returns a list of matched players.
 ```lua
 -- We'll assume the first matched player is the one we want
-player = server.matchPlayer("unwritten")[1]
+player = server:matchPlayer("unwritten")[1]
 ```
 
 #### Step 2b: Sending the player a message
