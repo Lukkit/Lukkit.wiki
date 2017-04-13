@@ -24,7 +24,7 @@ Uses plugin.config.set to save the first and last connection time to the file, a
 
 ```lua
 
-local Logging = lukkit.addPlugin( "Logging", "v1.0", function( plugin )
+local Logging = lukkit.addPlugin( "Logging", "v1.0.1", function( plugin )
   plugin.onEnable(
     function()
       plugin.print("This section creates the default configuration")
@@ -65,8 +65,8 @@ local Logging = lukkit.addPlugin( "Logging", "v1.0", function( plugin )
   events.add("asyncPlayerJoin", function(event)
     local player = event:getPlayer()
     if plugin.config.get("config.logging") == true then
-    -- This one will not be overridden on subsequent connections.
-      plugin.config.setDefault("player." .. player:getUniqueId():toString() .. ".last", os.date() )
+    -- This one will not be overridden on subsequent connections, good for saving a first join time
+      plugin.config.setDefault("player." .. player:getUniqueId():toString() .. ".first", os.date() )
     -- This one however, will be overridden on each connection.
       plugin.config.set("player." .. player:getUniqueId():toString() .. ".last", os.date() )
       plugin.config.save()
