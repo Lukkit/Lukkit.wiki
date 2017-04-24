@@ -24,85 +24,145 @@ Uses plugin.config.set to save the first and last connection time to the file, a
 
 ```lua
 
-local Logging = lukkit.addPlugin( "Logging", "v1.0.1", function( plugin )
-  plugin.onEnable(
-    function()
-      plugin.print("This section creates the default configuration")
-      plugin.config.setDefault("config.logging", false ) -- This means that, by default, this plugin is disabled.
-      plugin.config.save()
-    end
-  )
-  plugin.addCommand( "logging", "Toggles logging", "/logging <true|false|toggle>",
-    function(sender, args)
-      if sender:hasPermission("logging.toggle") == false then
-        sender:sendMessage("§cYou do not have permission to toggle logging.")
-        return
-      end
+-- Easy to use logging plugin for testing purposes.
+local Logging = lukkit.addPlugin("Logging", "v1.0.1", function(plugin)
+	-- Create the plugin and register its main functions.
+	
+	-- The following occurs when the plugin is enabled through a restart or reload.
+	plugin.onEnable(function()
+		-- Print to console.
+		plugin.print("This section creates the default configuration.")
+		
+		-- Set a value in the main config.yml file.
+		plugin.config.setDefault("config.logging", false)
+		
+		-- Save the main config.yml file.
+		plugin.config.save()
+	end)
+	
+	-- Register a command to be executed by a sender (console/player).
+	plugin.addCommand("logging", "Toggles logging", "/logging <true|false|toggle>", function(sender, args)
+		-- Check if the sender has permission to execute the command.
+		if(sender:hasPermission("logging.toggle") == false) then
+			-- Send a message to the sender.
+			sender:sendMessage("§8[§bLog§8] §7You do not have permission for that.")
+			
+			-- Exit.
+			return
+		end
 
-      if not args[1] or args[1] == "toggle" then
-        if plugin.config.get("config.logging") == true then
-          plugin.config.set("config.logging", false )
-          sender:sendMessage("Logging is now disabled")
-        else
-          plugin.config.set("config.logging", true )
-          sender:sendMessage("Logging is now enabled")
-        end
-        plugin.config.save()
-        return
-      end
+		-- Check if there are no arguments or the first argument is something specific.
+		if(not args[1] or args[1] == "toggle") then
+			-- Grab information from the main config.yml file and check it against a condition.
+			if(plugin.config.get("config.logging") == true) then
+				-- Set a value in the main config.yml file.
+				plugin.config.set("config.logging", false)
+				
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7Logging has been disabled.")
+			else
+				-- Set a value in the main config.yml file.
+				plugin.config.set("config.logging", true)
+				
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7Logging has been enabled.")
+			end
+			-- Save the main config.yml file.
+			plugin.config.save()
+			
+			-- Exit.
+			return
+		end
 
-      if args[1] == "true" then
-        plugin.config.set("config.logging", true)
-        sender:sendMessage("Logging is now enabled")
-      elseif args[1] == "false" then
-        plugin.config.set("config.logging", false)
-        sender:sendMessage("Logging is now disabled")
-      end
-      plugin.config.save()
-    end
-  )
+		-- Check if the first argument is something specific.
+		if(args[1] == "true") then
+			-- Set a value in the main config.yml file.
+			plugin.config.set("config.logging", true)
+			
+			-- Send a message to the sender.
+			sender:sendMessage("§8[§bLog§8] §7Logging has been enabled.")
+		-- Check if the first argument is something specific.
+		elseif(args[1] == "false") then
+			-- Set a value in the main config.yml file.
+			plugin.config.set("config.logging", false)
+			
+			-- Send a message to the sender.
+			sender:sendMessage("§8[§bLog§8] §7Logging has been disabled.")
+		end
+		-- Save the main config.yml file.
+		plugin.config.save()
+	end)
 
-  events.add("playerJoin", function(event)
-    local player = event:getPlayer()
-    if plugin.config.get("config.logging") == true then
-    -- This one will not be overridden on subsequent connections, good for saving a first join time
-      plugin.config.setDefault("player." .. player:getUniqueId():toString() .. ".first", os.date() )
-    -- This one however, will be overridden on each connection.
-      plugin.config.set("player." .. player:getUniqueId():toString() .. ".last", os.date() )
-      plugin.config.save()
-    end
-  end)
+	-- Register an event.
+	events.add("playerJoin", function(event)
+		-- Grab information from the main config.yml and check it against a condition.
+		if(plugin.config.get("config.logging") == true) then
+			-- Set a value in the main config.yml file.
+			plugin.config.setDefault("player."..event:getPlayer():getUniqueId():toString()..".first", os.date("%A, %B %d at %I:%M %p"))
+			
+			-- Set a value in the main config.yml file.
+			plugin.config.set("player."..event:getPlayer():getUniqueId():toString()..".last", os.date("%A, %B %d at %I:%M %p"))
+			
+			-- Save the main config.yml file.
+			plugin.config.save()
+		end
+	end)
 
-  plugin.addCommand("log", "Gets the first or last login time", "/log <name>", function(sender, args)
-    if sender:hasPermission("logging.check") == false then
-      sender:sendMessage("§cYou do not have permission to check log times")
-      return
-    end
-    if plugin.config.get("config.logging") ~= true then
-      sender:sendMessage("Logging is disabled")
-      return
-    end
-    if not args[1] then
-      sender:sendMessage("§c/log <name> [last|first]")
-      return
-    end
-    if args[1] then
-      local player = server:getOfflinePlayer(args[1])
-      if player:isOnline() == false and player:hasJoinedBefore() == false then
-        sender:sendMessage("This player has not played before")
-        return
-      end
-      local uuid = player:getUniqueId():toString()
-      if args[2] == "last" then
-        sender:sendMessage("Last Joined At: " .. plugin.config.get("player."..uuid..".last"))
-      elseif args[2] == "first" then
-        sender:sendMessage("First Joined At: " .. plugin.config.get("player."..uuid..".first"))
-      else
-        sender:sendMessage("First Joined At: " .. plugin.config.get("player."..uuid..".first"))
-        sender:sendMessage("Last Joined At: " .. plugin.config.get("player."..uuid..".last"))
-      end
-    end
-  end)
-
+	-- Register a command to be executed by a sender (console/player).
+	plugin.addCommand("log", "Gets the first or last login time of a player", "/log <name>", function(sender, args)
+		-- Check if the sender has permission to execute the command.
+		if(sender:hasPermission("logging.toggle") == false) then
+			-- Send a message to the sender.
+			sender:sendMessage("§8[§bLog§8] §7You do not have permission for that.")
+			
+			-- Exit.
+			return
+		end
+		
+		-- Grab information from the main config.yml and check it against a condition.
+		if(plugin.config.get("config.logging") ~= true) then
+			-- Send a message to the sender.
+			sender:sendMessage("§8[§bLog§8] §7Logging is currently disabled.")
+			
+			-- Exit.
+			return
+		end
+		
+		-- Check if there are no arguments.
+		if(not args[1]) then
+			-- Send a message to the sender.
+			sender:sendMessage("§c/log <name> [last|first]")
+			
+			-- Exit.
+			return
+		end
+		
+		-- Check if the first argument is set.
+		if(args[1]) then
+			-- Check if the specified player is online or has joined before.
+			if(server:getOfflinePlayer(args[1]):isOnline() == false or server:getOfflinePlayer(args[1]):hasPlayedBefore() == false or plugin.config.get("player."..server:getOfflinePlayer(args[1]):getUniqueId():toString()..".first") == nil) then
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7"..args[1].." has never joined the server.")
+				
+				-- Exit.
+				return
+			end
+			
+			-- Check if the second argument is something specific.
+			if(args[2] == "last") then
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7"..args[1].." last joined on "..plugin.config.get("player."..server:getOfflinePlayer(args[1]):getUniqueId():toString()..".last")..".")
+			-- Check if the second argument is something specific.
+			elseif(args[2] == "first") then
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7"..args[1].." first joined on "..plugin.config.get("player."..server:getOfflinePlayer(args[1]):getUniqueId():toString()..".first")..".")
+			-- Check if the second argument is not something specific.
+			else
+				-- Send a message to the sender.
+				sender:sendMessage("§8[§bLog§8] §7"..args[1].." first joined on "..plugin.config.get("player."..server:getOfflinePlayer(args[1]):getUniqueId():toString()..".first")..".")
+				sender:sendMessage("§8[§bLog§8] §7"..args[1].." last joined on "..plugin.config.get("player."..server:getOfflinePlayer(args[1]):getUniqueId():toString()..".last")..".")
+			end
+		end
+	end)
 end)
 ```
