@@ -1,1 +1,1 @@
-Checkout the new [wiki for Lukkit 2.0](2.0-Home)!
+Check out the new [wiki for Lukkit 2.0](2.0-Home).
