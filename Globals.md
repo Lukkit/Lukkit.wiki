@@ -7,7 +7,7 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 | [util](Globals#util) | Lua utilities
 | [config](Globals#config) | Configuration files
 
-## Plugin
+# Plugin
 Represented by `plugin`.
 
 ### onLoad
