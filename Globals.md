@@ -96,7 +96,7 @@ Export a resource from inside of the plugin workspace to the plugin's data folde
 Get a YAML or JSON storage file.
 More information can be found [here](Storage).
 
-## Log
+# Log
 Represented by `logger`.
 
 ### info
@@ -131,7 +131,7 @@ Example:
 logger.debug("Message")
 ```
 
-## Utilities
+# Utilities
 Represented by `util`.
 
 More information coming soon.
