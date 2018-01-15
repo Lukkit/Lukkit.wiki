@@ -1,1 +1,1 @@
-Check out the new [wiki for Lukkit 2.0](Lukkit-v2.0).
+If you need help, be sure to join the development team on [Discord](https://dev.theartex.net/discord/).
