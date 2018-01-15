@@ -33,7 +33,7 @@ end)
 Both the `onEnable` and `onDisable` events are located inside of the [plugin global](Globals). The plugin global contains all events and methods relating to the plugin.
 
 ## Commands
-Creating commands in Lukkit is simple and requires only three lines. When creating a command in Lukkit, information about the command is stored in objects, such as the name and description. More information about commands can be found [here](Commands). 
+Creating commands in Lukkit is simple and requires only three lines of code. When creating a command in Lukkit, information about the command is stored in objects, such as the name and description. More information about commands can be found [here](Commands). 
 
 An example of a main Lua file with a command looks like:
 ```lua
@@ -51,7 +51,26 @@ end)
 ```
 
 ## Events
-More information coming soon.
+Just like creating commands, listening for events in Lukkit is very simple and only requires three lines of code. With events and commands, you can also get information about the player or other information that is returned in the event. More information about events can be found [here](Events).
+
+An example of a main Lua file with an event looks like:
+```lua
+plugin.onEnable(function()
+  logger.info("My first plugin is enabled!")
+end)
+
+plugin.onDisable(function()
+  logger.info("My first plugin is disabled!")
+end)
+
+local testCommand = plugin.addCommand({name="hello",description="Hello world"}, function(cmd)
+    plugin.getServer():broadcastMessage("Hello, world!")
+end)
+
+plugin.registerEvent("BlockBreakEvent", function(event)
+    event:getPlayer():sendMessage("You broke a block")
+end)
+```
 
 ## Packaging
 More information coming soon.
