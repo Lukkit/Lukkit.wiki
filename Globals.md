@@ -44,19 +44,50 @@ end)
 Add a command.
 More information can be found [here](Commands).
 
+Example:
+```lua
+local testCommand = plugin.addCommand({name="hello",description="Hello world"}, function(cmd)
+    plugin.getServer():broadcastMessage("Hello, world!")
+end)
+```
+
 ### registerEvent  
 Register an event.
 More information can be found [here](Events).
+
+Example:
+```lua
+plugin.registerEvent("BlockBreakEvent", function(e)
+    e:getPlayer():sendMessage("You broke a break")
+end)
+```
 
 ### getServer         
 Returns the server object.
 This is the same as `Bukkit.getServer()` in Java.
 
+Example:
+```lua
+local server = plugin.getServer()
+```
+
 ### isNaggable        
 Returns true if the plugin is able to nag to the log or false if otherwise.
 
+Example:
+```lua
+if plugin.isNaggable() then
+    logger.info("Plugin is naggable")
+end
+```
+
 ### setNaggable     
 Set the nagging state.
+
+Example:
+```lua
+plugin.setNaggable(true)
+```
 
 ### exportResource    
 Export a resource from inside of the plugin workspace to the plugin's data folder.
@@ -71,18 +102,33 @@ Represented by `logger`.
 ### info
 Log information to the console at the info level.
 
+Example:
+```lua
+logger.info("Message")
+```
+
 ### warn
 Log information to the console at the warn level.
 
+Example:
+```lua
+logger.warn("Message")
+```
+
 ### severe
 Log information to the console at the severe level.
+
+Example:
+```lua
+logger.severe("Message")
+```
 
 ### debug
 Log information to the console at the debug level.
 
 Example:
 ```lua
-logger.info("Hello, world!")
+logger.debug("Message")
 ```
 
 ## Utilities
