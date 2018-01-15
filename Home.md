@@ -8,4 +8,4 @@ Lukkit allows developers to create plugins for the Spigot API quickly and easily
  - Lukkit can be used to do almost anything that a normal Spigot plugin can
 
 ## Where do I start?
-You can get started creating you very own Lukkit plugin by following our [getting started](2.0-Getting-Started) guide!
+You can get started creating you very own Lukkit plugin by following our [getting started](Getting-Started) guide!
