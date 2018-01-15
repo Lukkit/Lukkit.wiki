@@ -134,8 +134,4 @@ logger.debug("Message")
 ## Utilities
 Represented by `util`.
 
-### getSkullMeta
-Returns the skull meta from an item stack.
-
-## Configuration
 More information coming soon.
