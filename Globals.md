@@ -1,24 +1,28 @@
-Globals are variables that can be accessed from any scope, these variables are to allow you to manipulate bukkit, control your plugin, and help you out.
+Globals are variables that can be accessed at any time from anywhere inside of your plugin. These variables allow you to control and manipulate your plugin and access the Bukkit and Spigot API.
 
 | Global | Description
 | --- | ---
-| [plugin](2.0-Globals#plugin) | Control your plugin
-| [logger](2.0-Globals#logger) | Log to the console
-| [util](2.0-Globals#util) | Java utilitys
-| [config](2.0-Globals#config) | Store info in configuration files
+| [plugin](Globals#plugin) | Plugin control
+| [logger](Globals#logger) | Console logging
+| [util](Globals#util) | Lua utilities
+| [config](Globals#config) | Configuration files
 
-## plugin
+## Plugin
+Represented by `plugin`.
 
-### `plugin.onLoad()`
-Event for when the plugin is loaded
-Example:
+### onLoad
+The plugin has been loaded.
+
+Example: 
 ```lua
 plugin.onLoad(function()
   logger.info("Plugin loaded")
 end)
 ```
-### `plugin.onEnable()`
-Event for when the plugin is disabled
+
+### onEnable
+The plugin has been enabled.
+
 Example:
 ```lua
 plugin.onEnable(function()
@@ -26,8 +30,9 @@ plugin.onEnable(function()
 end)
 ```
 
-### `plugin.onDisable()`
-Event for when the plugin is disabled
+### onDisable
+Plugin has been disabled.
+
 Example:
 ```lua
 plugin.onDisable(function()
@@ -35,52 +40,56 @@ plugin.onDisable(function()
 end)
 ```
 
-### `plugin.addCommand()`        
-Add a command, more at [2.0 Commands](2.0-Commands)
+### addCommand       
+Add a command.
+More information can be found [here](Commands).
 
-### `plugin.registerEvent()`     
-Create an event, more at [2.0 Events](2.0-Events)
+### registerEvent  
+Register an event.
+More information can be found [here](Events).
 
-### `plugin.getServer()`         
-Get the server object, same as `Bukkit.getServer()` in Java
+### getServer         
+Returns the server object.
+This is the same as `Bukkit.getServer()` in Java.
 
-### `plugin.isNaggable()`        
-Simple boolean if we can still nag to the logs about things
+### isNaggable        
+Returns true if the plugin is able to nag to the log or false if otherwise.
 
-### `plugin.setNaggable()`       
-Set the nagging state
+### setNaggable     
+Set the nagging state.
 
-### `plugin.exportResource()`    
-Export a resource from inside of the plugin workspace to the plugin data folder
+### exportResource    
+Export a resource from inside of the plugin workspace to the plugin's data folder.
 
-### `plugin.getStorageObject()`  
-Get a YAML or JSON storage file, more at [2.0 Storage](2.0-Storage)
+### getStorageObject  
+Get a YAML or JSON storage file.
+More information can be found [here](Storage).
 
-## logger
+## Log
+Represented by `logger`.
 
-### `logger.info()`
-Log to the console at info level
+### info
+Log information to the console at the info level.
 
-### `logger.warn()`
-Log to the console at warning level
+### warn
+Log information to the console at the warn level.
 
-### `logger.severe()`
-Log to the console at error level
+### severe
+Log information to the console at the severe level.
 
-### `logger.debug()`
-Log to the console at debug level
+### debug
+Log information to the console at the debug level.
 
-### Example
+Example:
 ```lua
 logger.info("Hello, world!")
 ```
 
-## util
+## Utilities
+Represented by `util`.
 
-### `util.getSkullMeta()`
-Get skull meta from an item stack
+### getSkullMeta
+Returns the skull meta from an item stack.
 
-### `util.getServer()`
-Get the server object, same as `Bukkit.getServer()` in Java
-
-## config
+## Configuration
+More information coming soon.
