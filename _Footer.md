@@ -1,1 +1,1 @@
-Content may be subject to change over the next month or so as 2.0 is developed.
+The content of this wiki is subject to change at any time.
