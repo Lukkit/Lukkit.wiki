@@ -96,6 +96,21 @@ Export a resource from inside of the plugin workspace to the plugin's data folde
 Get a YAML or JSON storage file.
 More information can be found [here](Storage).
 
+Example:
+```lua
+pluginConfig = plugin.getStorageObject("config.yml")
+
+plugin.onEnable(function()
+    if pluginConfig:setDefaultValue("join-message", "§a%s joined the game!") then
+        pluginConfig:save()
+    end
+end)
+
+plugin.registerEvent("PlayerJoinEvent", function(event)
+    event:setJoinMessage(string.format(pluginConfig:getValue("join-message"), event:getPlayer():getDisplayName()))
+end)
+```
+
 # Log
 Represented by `logger`.
 
