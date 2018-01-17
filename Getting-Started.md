@@ -30,7 +30,7 @@ plugin.onDisable(function()
   logger.info("My first plugin is disabled!")
 end)
 ```
-Both the `onEnable` and `onDisable` events are located inside of the [plugin global](Globals). The plugin global contains all events and methods relating to the plugin.
+Both the `onEnable` and `onDisable` events are located inside of the [plugin global](Globals#plugin). The plugin global contains all events and methods relating to the plugin.
 
 ## Commands
 Creating commands in Lukkit is simple and requires only three lines of code. When creating a command in Lukkit, information about the command is stored in objects, such as the name and description. More information about commands can be found [here](Commands). 
