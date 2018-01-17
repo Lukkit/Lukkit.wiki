@@ -14,7 +14,7 @@ Lukkit allows you to easily create commands with just a few simple lines of code
 # Examples
 The following are specific examples of commands and how they can be used.
 
-Note that, in each of these examples, the player can be returned from using `cmd.getSender()`.
+Note that, in each of these examples, the player is returned when calling `cmd.getSender()`.
 
 ### Specifications
 This example contains a command with all specifications.
@@ -26,6 +26,8 @@ end)
 
 ### Arguments
 This example contains a command that requires arguments.
+
+The list of arguments is returned when calling `cmd.getArgs()`.
 ```lua
 plugin.addCommand({name="command", description="Execute the command /command", usage="/command <message>", minArgs=1}, function(cmd)
     cmd.getSender():sendMessage("You executed /command with the message: " .. cmd.getArgs()[1])
