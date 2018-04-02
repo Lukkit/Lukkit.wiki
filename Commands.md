@@ -2,7 +2,7 @@ Lukkit allows you to easily create commands with just a few simple lines of code
 
 | Specification | Description
 | --- | ---
-| name | Name of the command that also represents the text after a slash
+| name* | Name of the command that also represents the text after a slash
 | description | Description of the command and its function
 | usage | Message to be displayed if the command is not executed properly
 | permission | The permission required to execute the command
@@ -10,6 +10,8 @@ Lukkit allows you to easily create commands with just a few simple lines of code
 | maxArgs | The maximum amount of arguments that the user can specify
 | minArgs | The minimum amount of arguments that the user can specify
 | runAsync | A boolean value for whether the command should be run asynchronously or not
+
+\* = Required
 
 # Examples
 The following are specific examples of commands and how they can be used.
