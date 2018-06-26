@@ -15,7 +15,7 @@ name: My First Lukkit Plugin
 description: My very first Lukkit plugin.
 author: YourName
 ```
-Remember, any spaces in the name of your plugin will be replaced with underscores when the plugin is loaded.
+Spaces in plugin names are no longer supported by Bukkit.
 
 ## Main Lua File
 The main Lua file is defined in your `plugin.yml` file and is the first file that is run when your plugin starts. This file does not have to be called name, as long as the name defined in your `plugin.yml` file matches that of your main file. 
