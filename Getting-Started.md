@@ -11,7 +11,7 @@ An example of a `plugin.yml` file looks like:
 ```yaml
 main: main.lua
 version: 1.0
-name: My First Lukkit Plugin
+name: My-First-Lukkit-Plugin
 description: My very first Lukkit plugin.
 author: YourName
 ```
