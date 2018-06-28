@@ -59,7 +59,7 @@ plugin.onDisable(function()
 end)
 ```
 
-### `plugin.addCommand(options: table, callback: function)`: [command](Commands#command)
+### `plugin.addCommand(options: table, callback: function)`: [Command](Commands#command)
 Create a command. More information on creating commands can be found [here](Commands).
 ```lua
 local testCommand = plugin.addCommand({name="hello",description="Hello world"}, function(cmd)
