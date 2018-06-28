@@ -51,7 +51,7 @@ Returns the command label that was executed.
 # Examples
 The following are specific examples of commands and how they can be used.
 
-Note that, in each of these examples, the player is returned when calling `cmd.getSender()`.
+Note that, in each of these examples, the player is returned when calling [commandEvent.getSender()](#commandeventgetsender-orgbukkitcommandcommandsender).
 
 ### Specifications
 This example contains a command with all specifications.
@@ -64,7 +64,7 @@ end)
 ### Arguments
 This example contains a command that requires arguments.
 
-The list of arguments is returned when calling `commandEvent.getArgs()`.
+The list of arguments is returned when calling [commandEvent.getArgs()](#commandeventgetargs-array).
 ```lua
 plugin.addCommand({name="command", description="Execute the command /command", usage="/command <message>", minArgs=1}, function(commandEvent)
     commandEvent.getSender():sendMessage("You executed /command with the message: " .. cmd.getArgs()[1])
