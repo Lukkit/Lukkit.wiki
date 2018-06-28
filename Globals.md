@@ -9,7 +9,7 @@ Globals are resources that can be accessed at any time from anywhere inside of y
 | [config](Globals#config) | Configuration files
 
 # Global Functions
-Functions for importing Lua modules and creating new instances also allow the use of various placeholders that can cut down on development time and create a more organized environment. Pound symbols `#` inserted in parameter strings are replaced with `nz.co.jammehcow.lukkit.environment` and dollar signs `$` inserted in parameter strings are replaced with `org.bukkit` when the plugin is loaded.
+Functions for importing Lua modules and creating new instances also allow the use of various placeholders that can cut down on development time and create a more organized environment. Pound symbols `#` inserted in parameter strings are replaced with `nz.co.jammehcow.lukkit.environment` and dollar signs `$` with `org.bukkit`.
 
 ### `require "path"` or `require(path: string)`: module
 Import Lua modules into the current script. This function is the same as the original Lua require method and can be used in that manner. The specified path must be relative to the location of the current Lua script. In the following example, the file extension `.lua` is not necessary for importing modules.
