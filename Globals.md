@@ -11,7 +11,7 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 # Global Functions
 These functions are in the global scope and can be canned anywhere. [import()](#import) and [newInstance()](#newinstance) also have some shortcuts to make your code shorter; Inserting a `#` in your  string will replace it with `nz.co.jammehcow.lukkit.environment` and a `$` will replace to `org.bukkit`.
 
-#### `require "path"` or `require(path: string)`: module
+### `require "path"` or `require(path: string)`: module
 Requires and imports another Lua script, the path is relative to the plugin file root. This does the same thing as the normal Lua require method
 
 Example:
@@ -20,7 +20,7 @@ utils = require 'utils'
 ```
 In this example the file `utils.lua` is imported into the `utils` var.
 
-#### `import(class: string)`: Static Java class
+### `import(class: string)`: Static Java class
 Imports a Java enum or static class into the script
 
 Example:
@@ -28,7 +28,7 @@ Example:
 local material = import("$.Material")
 ```
 
-#### `newInstance(class: string, args: array)`: Java object
+### `newInstance(class: string, args: array)`: Java object
 Creates a new instance of a Java object
 
 Example:
@@ -40,7 +40,7 @@ plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
 # Plugin
 Represented by `plugin`.
 
-#### `plugin.onLoad(callback: function)`
+### `plugin.onLoad(callback: function)`
 Called when the plugin has been loaded.
 
 Example: 
@@ -50,7 +50,7 @@ plugin.onLoad(function()
 end)
 ```
 
-#### `plugin.onEnable(callback: function)`
+### `plugin.onEnable(callback: function)`
 Called when the plugin has been enabled.
 
 Example:
@@ -60,7 +60,7 @@ plugin.onEnable(function()
 end)
 ```
 
-#### `plugin.onDisable(callback: function)`
+### `plugin.onDisable(callback: function)`
 Called when the plugin has been disabled.
 
 Example:
@@ -70,7 +70,7 @@ plugin.onDisable(function()
 end)
 ```
 
-#### `plugin.addCommand(options: table, callback: function)`: [Command](Commands#command)
+### `plugin.addCommand(options: table, callback: function)`: [Command](Commands#command)
 Add a command.
 More information can be found [here](Commands).
 
@@ -81,7 +81,7 @@ local testCommand = plugin.addCommand({name="hello",description="Hello world"}, 
 end)
 ```
 
-#### `plugin.registerEvent(event: string, callback: function)`
+### `plugin.registerEvent(event: string, callback: function)`
 Register an event.
 More information can be found [here](Events).
 
@@ -92,7 +92,7 @@ plugin.registerEvent("BlockBreakEvent", function(e)
 end)
 ```
 
-#### `plugin.getServer()`: [org.bukkit.Server](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Server.html)
+### `plugin.getServer()`: [org.bukkit.Server](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Server.html)
 Returns the server object.
 This is the same as `Bukkit.getServer()` in Java.
 
@@ -101,7 +101,7 @@ Example:
 local server = plugin.getServer()
 ```
 
-#### `plugin.isNaggable()`: boolean  
+### `plugin.isNaggable()`: boolean  
 Returns true if the plugin is able to nag to the log or false if otherwise.
 
 Example:
@@ -111,7 +111,7 @@ if plugin.isNaggable() then
 end
 ```
 
-#### `plugin.setNaggable(nag: boolean)`
+### `plugin.setNaggable(nag: boolean)`
 Set the nagging state.
 
 Example:
@@ -119,10 +119,10 @@ Example:
 plugin.setNaggable(true)
 ```
 
-#### `plugin.exportResource(path: string, replace: boolean)`:
+### `plugin.exportResource(path: string, replace: boolean)`:
 Export a resource from inside of the plugin workspace to the plugin's data folder.
 
-#### `plugin.getStorageObject(file: string)`: [StorageObject](Storage#storageobject)
+### `plugin.getStorageObject(file: string)`: [StorageObject](Storage#storageobject)
 Get a YAML or JSON storage file.
 More information can be found [here](Storage).
 
@@ -144,7 +144,7 @@ end)
 # Log
 Represented by `logger`.
 
-#### `logger.info(msg: string)`
+### `logger.info(msg: string)`
 Log information to the console at the info level.
 
 Example:
@@ -152,7 +152,7 @@ Example:
 logger.info("Message")
 ```
 
-#### `logger.warn(msg: string)`
+### `logger.warn(msg: string)`
 Log information to the console at the warning level.
 
 Example:
@@ -160,7 +160,7 @@ Example:
 logger.warn("Message")
 ```
 
-#### `logger.severe(msg: string)`
+### `logger.severe(msg: string)`
 Log information to the console at the severe level.
 
 Example:
@@ -168,7 +168,7 @@ Example:
 logger.severe("Message")
 ```
 
-#### `logger.debug(msg: string)`
+### `logger.debug(msg: string)`
 Log information to the console at the debug level.
 
 Example:
