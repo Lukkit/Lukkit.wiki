@@ -9,11 +9,7 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 | [config](Globals#config) | Configuration files
 
 # Global Functions
-
-| [require()](Globals#require) | Require lua scripts
-| [import()](Globals#import()) | Import Java class
-| [newInstance()](Globals#newinstance()) | Configuration files
-
+These functions are in the global scope and can be canned anywhere. [import()](#import) and [newInstance()](#newinstance) also have some shortcuts to make your code shorter; Inserting a `#` in your  string will replace it with `nz.co.jammehcow.lukkit.environment` and a `$` will replace to `org.bukkit`.
 
 ### `require "path"` or `require(path: string)`: module
 Requires and imports another Lua script, the path is relative to the plugin file root. This does the same thing as the normal Lua require method
@@ -31,11 +27,14 @@ Example:
 local material = import("$.Material")
 ```
 
-### `newInstance(class: string, args: array)`: Java class instance
+### `newInstance(class: string, args: array)`: Java object
+Creates a new instance of a Java object
 
 Example:
 ```lua
+color = newInstance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
 plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
+```
 
 # Plugin
 Represented by `plugin`.
