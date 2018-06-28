@@ -2,10 +2,40 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 
 | Global | Description
 | --- | ---
+| [Global Functions](Globals#global-functions) | Functions in global scope
 | [plugin](Globals#plugin) | Plugin control
 | [logger](Globals#logger) | Console logging
 | [util](Globals#util) | Lua utilities
 | [config](Globals#config) | Configuration files
+
+# Global Functions
+
+| [require()](Globals#require) | Require lua scripts
+| [import()](Globals#import()) | Import Java class
+| [newInstance()](Globals#newinstance()) | Configuration files
+
+
+### `require "path"` or `require(path: string)`: module
+Requires and imports another Lua script, the path is relative to the plugin file root. This does the same thing as the normal Lua require method
+
+Example:
+```lua
+require 'fly'
+```
+
+### `import(class: string)`: Static Java class
+Imports a Java enum or static class into the script
+
+Example:
+```lua
+local material = import("$.Material")
+```
+
+### `newInstance(class: string, args: array)`: Java class instance
+
+Example:
+```lua
+plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
 
 # Plugin
 Represented by `plugin`.
