@@ -16,8 +16,9 @@ Requires and imports another Lua script, the path is relative to the plugin file
 
 Example:
 ```lua
-require 'fly'
+utils = require 'utils'
 ```
+In this example the file `utils.lua` is imported into the `utils` var.
 
 ### `import(class: string)`: Static Java class
 Imports a Java enum or static class into the script
