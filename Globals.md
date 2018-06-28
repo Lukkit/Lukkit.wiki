@@ -5,7 +5,7 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 | [Global Functions](Globals#global-functions) | Functions in global scope
 | [plugin](Globals#plugin) | Plugin control
 | [logger](Globals#logger) | Console logging
-| [util](Globals#util) | Lua utilities
+| [util](Globals#utilities) | Lua utilities
 | [config](Globals#config) | Configuration files
 
 # Global Functions
