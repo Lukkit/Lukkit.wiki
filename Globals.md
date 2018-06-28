@@ -1,4 +1,4 @@
-Globals are variables that can be accessed at any time from anywhere inside of your plugin. These variables allow you to control and manipulate your plugin and access the Bukkit and Spigot API.
+Globals are resources that can be accessed at any time from anywhere inside of your plugin. These resources can be variables or functions and allow you to control and manipulate your plugin and access the Bukkit and Spigot API.
 
 | Global | Description
 | --- | ---
@@ -9,41 +9,34 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 | [config](Globals#config) | Configuration files
 
 # Global Functions
-These functions are in the global scope and can be canned anywhere. [import()](#importclass-string-static-java-class) and [newInstance()](#newinstanceclass-string-args-array-java-object) also have some shortcuts to make your code shorter; Inserting a `#` in your  string will replace it with `nz.co.jammehcow.lukkit.environment` and a `$` will replace to `org.bukkit`.
+Functions for importing Lua modules and creating new instances also allow the use of various placeholders that can cut down on development time and create a more organized environment. Inserted `#` within strings with be replaced with `nz.co.jammehcow.lukkit.environment` and inserted `$` will be replaced with `org.bukkit` when the plugin is loaded.
 
 ### `require "path"` or `require(path: string)`: module
-Requires and imports another Lua script, the path is relative to the plugin file root. This does the same thing as the normal Lua require method
-
-Example:
+Import Lua modules into the current script. This function is the same as the original Lua require method and can be used in that manner. The specified path must be relative to the location of the current Lua script.
 ```lua
 utils = require 'utils'
 ```
-In this example the file `utils.lua` is imported into the `utils` var.
 
-### `import(class: string)`: Static Java class
-Imports a Java enum or static class into the script
-
-Example:
+### `import(class: string)`: static Java class
+Import an enum or static class from Java into the current script.
 ```lua
 local material = import("$.Material")
 ```
 
 ### `newInstance(class: string, args: array)`: Java object
-Creates a new instance of a Java object
-
-Example:
+Create a new instance of an object from Java.
 ```lua
 color = newInstance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
 plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
 ```
 
-# Plugin
+# Global Variables
+
+## Plugin
 Represented by `plugin`.
 
 ### `plugin.onLoad(callback: function)`
-Called when the plugin has been loaded.
-
-Example: 
+Event called when the plugin has been loaded.
 ```lua
 plugin.onLoad(function()
   logger.info("Plugin loaded")
@@ -51,9 +44,7 @@ end)
 ```
 
 ### `plugin.onEnable(callback: function)`
-Called when the plugin has been enabled.
-
-Example:
+Event called when the plugin has been enabled.
 ```lua
 plugin.onEnable(function()
   logger.info("Plugin enabled")
@@ -61,20 +52,15 @@ end)
 ```
 
 ### `plugin.onDisable(callback: function)`
-Called when the plugin has been disabled.
-
-Example:
+Event called when the plugin has been disabled.
 ```lua
 plugin.onDisable(function()
   logger.info("Plugin disabled")
 end)
 ```
 
-### `plugin.addCommand(options: table, callback: function)`: [Command](Commands#command)
-Add a command.
-More information can be found [here](Commands).
-
-Example:
+### `plugin.addCommand(options: table, callback: function)`: [command](Commands#command)
+Create a command. More information on creating commands can be found [here](Commands).
 ```lua
 local testCommand = plugin.addCommand({name="hello",description="Hello world"}, function(cmd)
     plugin.getServer():broadcastMessage("Hello, world!")
@@ -82,10 +68,7 @@ end)
 ```
 
 ### `plugin.registerEvent(event: string, callback: function)`
-Register an event.
-More information can be found [here](Events).
-
-Example:
+Register an event. More information on registering events can be found [here](Events).
 ```lua
 plugin.registerEvent("BlockBreakEvent", function(e)
     e:getPlayer():sendMessage("You broke a break")
@@ -93,18 +76,13 @@ end)
 ```
 
 ### `plugin.getServer()`: [org.bukkit.Server](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Server.html)
-Returns the server object.
-This is the same as `Bukkit.getServer()` in Java.
-
-Example:
+Returns the server object. This is equivalent to `Bukkit.getServer()` in Java.
 ```lua
 local server = plugin.getServer()
 ```
 
 ### `plugin.isNaggable()`: boolean  
-Returns true if the plugin is able to nag to the log or false if otherwise.
-
-Example:
+Returns true if the plugin can nag to the log or false otherwise.
 ```lua
 if plugin.isNaggable() then
     logger.info("Plugin is naggable")
@@ -113,8 +91,6 @@ end
 
 ### `plugin.setNaggable(nag: boolean)`
 Set the nagging state.
-
-Example:
 ```lua
 plugin.setNaggable(true)
 ```
@@ -123,10 +99,7 @@ plugin.setNaggable(true)
 Export a resource from inside of the plugin workspace to the plugin's data folder.
 
 ### `plugin.getStorageObject(file: string)`: [StorageObject](Storage#storageobject)
-Get a YAML or JSON storage file.
-More information can be found [here](Storage).
-
-Example:
+Read a YAML or JSON storage file. More information on storage files can be found [here](Storage).
 ```lua
 pluginConfig = plugin.getStorageObject("config.yml")
 
@@ -141,47 +114,34 @@ plugin.registerEvent("PlayerJoinEvent", function(event)
 end)
 ```
 
-# Log
+## Log
 Represented by `logger`.
 
 ### `logger.info(msg: string)`
 Log information to the console at the info level.
-
-Example:
 ```lua
 logger.info("Message")
 ```
 
 ### `logger.warn(msg: string)`
 Log information to the console at the warning level.
-
-Example:
 ```lua
 logger.warn("Message")
 ```
 
 ### `logger.severe(msg: string)`
 Log information to the console at the severe level.
-
-Example:
 ```lua
 logger.severe("Message")
 ```
 
 ### `logger.debug(msg: string)`
 Log information to the console at the debug level.
-
-Example:
 ```lua
 logger.debug("Message")
 ```
 
-# Utilities
+## Utilities
 Represented by `util`.
 
 More information coming soon.
-
-# Config
-Represented by `config`.
-
-Deprecated, use [Storage](Storage) instead.
