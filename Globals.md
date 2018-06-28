@@ -40,7 +40,7 @@ plugin.onDisable(function()
 end)
 ```
 
-### `plugin.addCommand(options: [Command Options](Commands#command-options), callback: function)`: [Command](Commands#command)
+### `plugin.addCommand(options: table, callback: function)`: [Command](Commands#command)
 Add a command.
 More information can be found [here](Commands).
 
