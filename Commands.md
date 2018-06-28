@@ -27,25 +27,25 @@ The command options is the first parameter of the [plugin.addCommand()](Globals#
 # CommandEvent
 The command event is passed into the callback function of the [plugin.addCommand()](Globals#addcommand) method. This event has some properties to help you operate the command. It is represented by `commandEvent`, look at the [examples](#examples) to see how it's used.
 
-### `commandEvent.isPlayerSender()`: boolean
+#### `commandEvent.isPlayerSender()`: boolean
 Returns true if the command sender is a player and false otherwise
 
-### `commandEvent.isConsoleSender()`: boolean
+#### `commandEvent.isConsoleSender()`: boolean
 Returns true if the command sender is the console and false otherwise
 
-### `commandEvent.isBlockSender()`: boolean
+#### `commandEvent.isBlockSender()`: boolean
 Returns true if the command sender is a block (a command block) and false otherwise
 
-### `commandEvent.isEntitySender()`: boolean
+#### `commandEvent.isEntitySender()`: boolean
 Returns true if the command sender is an entity or a player and false otherwise
 
-### `commandEvent.getSender()`: [org.bukkit.command.CommandSender](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/command/CommandSender.html)
+#### `commandEvent.getSender()`: [org.bukkit.command.CommandSender](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/command/CommandSender.html)
 Returns the command sender
 
-### `commandEvent.getArgs()`: array
+#### `commandEvent.getArgs()`: array
 Returns the commands args
 
-### `commandEvent.getCommand()`: string
+#### `commandEvent.getCommand()`: string
 Returns the command label that was executed.
 
 # Examples
