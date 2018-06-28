@@ -114,7 +114,7 @@ end)
 # Log
 Represented by `logger`.
 
-### info
+### `logger.info(msg: string)`
 Log information to the console at the info level.
 
 Example:
@@ -122,7 +122,7 @@ Example:
 logger.info("Message")
 ```
 
-### warn
+### `logger.warn(msg: string)`
 Log information to the console at the warning level.
 
 Example:
@@ -130,7 +130,7 @@ Example:
 logger.warn("Message")
 ```
 
-### severe
+### `logger.severe(msg: string)`
 Log information to the console at the severe level.
 
 Example:
@@ -138,7 +138,7 @@ Example:
 logger.severe("Message")
 ```
 
-### debug
+### `logger.debug(msg: string)`
 Log information to the console at the debug level.
 
 Example:
