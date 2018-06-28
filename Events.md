@@ -62,18 +62,18 @@ end)
 # Event List
 This is a list of every event in the current version of Bukkit (1.12.2)
 
-| Section                     |
-| --------------------------- |
-| Block | Events relating to when a block is changed or interacts with the world. |
-| Enchantment | Events triggered from an enchantment table. |
-| Entity | Events relating to entities, excluding some directly referencing some more specific entity types. |
-| Hanging | Events relating to entities that hang. |
-| Inventory | Events relating to inventory manipulation. |
-| Player | Events relating to players. |
-| Server | Events relating to programmatic state changes on the server. |
-| Vehicle | Events relating to vehicular entities. |
-| Weather | Events relating to weather. |
-| World | Events triggered by various world states or changes. |
+| Section | Description |
+| --- | --- |
+| [Block](#block)            | Events relating to when a block is changed or interacts with the world. |
+| [Enchantment](#enchantment) | Events triggered from an enchantment table. |
+| [Entity](#entity)          | Events relating to entities, excluding some directly referencing some more specific entity types. |
+| [Hanging](#hanging)        | Events relating to entities that hang. |
+| [Inventory](#inventory)    | Events relating to inventory manipulation. |
+| [Player](#player)          | Events relating to players. |
+| [Server](#server)          | Events relating to programmatic state changes on the server. |
+| [Vehicle](#vehicle)        | Events relating to vehicular entities. |
+| [Weather](#weather)        | Events relating to weather. |
+| [World](#world)            | Events triggered by various world states or changes. |
 
 ## Block
 Events relating to when a block is changed or interacts with the world.
