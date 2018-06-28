@@ -9,7 +9,7 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 | [config](Globals#config) | Configuration files
 
 # Global Functions
-These functions are in the global scope and can be canned anywhere. [import()](#import) and [newInstance()](#newinstance) also have some shortcuts to make your code shorter; Inserting a `#` in your  string will replace it with `nz.co.jammehcow.lukkit.environment` and a `$` will replace to `org.bukkit`.
+These functions are in the global scope and can be canned anywhere. [import()](#importclass-string-static-java-class) and [newInstance()](#newinstanceclass-string-args-array-java-object) also have some shortcuts to make your code shorter; Inserting a `#` in your  string will replace it with `nz.co.jammehcow.lukkit.environment` and a `$` will replace to `org.bukkit`.
 
 ### `require "path"` or `require(path: string)`: module
 Requires and imports another Lua script, the path is relative to the plugin file root. This does the same thing as the normal Lua require method
