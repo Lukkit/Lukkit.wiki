@@ -5,7 +5,7 @@ Download the latest version of Lukkit. The most recent beta build can be downloa
 Create a folder inside of your plugins folder. You can name this folder whatever you like as long as it has the `.lkt` extension. For example, `MyFirstLukkitPlugin.lkt` would be a great name to start with. Inside of the folder you have just created, create two more new files named `main.lua` and `plugin.yml`. These files will be used to control and configure your Lukkit plugin.
 
 ## Plugin Configuration
-The `plugin.yml` file is where information on your plugin, such as the description, author and version will be stored. The format of this file follows the same structure as that of the Bukkit or Spigot `plugin.yml`. However, unlike the `plugin.yml` in Bukkit and Spigot, you are not required to fill out the commands section. More information on the `plugin.yml` file can be found [here](Plugin-Configuration).
+The `plugin.yml` file is where information on your plugin, such as the description, author and version will be stored. The format of this file follows the same structure as that of the Bukkit or Spigot `plugin.yml`. However, unlike the `plugin.yml` in Bukkit and Spigot, you are not required to fill out the commands section. More information on the `plugin.yml` file can be found [here](https://bukkit.gamepedia.com/Plugin_YAML), do not include the `commands` section as it will cause errors.
 
 An example of a `plugin.yml` file looks like:
 ```yaml
