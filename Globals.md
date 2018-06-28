@@ -180,3 +180,8 @@ logger.debug("Message")
 Represented by `util`.
 
 More information coming soon.
+
+# Config
+Represented by `config`.
+
+Deprecated, use [Storage](Storage) instead.
