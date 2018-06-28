@@ -122,7 +122,7 @@ plugin.setNaggable(true)
 ### `plugin.exportResource(path: string, replace: boolean)`:
 Export a resource from inside of the plugin workspace to the plugin's data folder.
 
-### `plugin.getStorageObject(file: string)`:
+### `plugin.getStorageObject(file: string)`: [StorageObject](Storage#storageobject)
 Get a YAML or JSON storage file.
 More information can be found [here](Storage).
 
