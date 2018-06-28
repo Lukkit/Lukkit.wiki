@@ -10,8 +10,8 @@ Globals are variables that can be accessed at any time from anywhere inside of y
 # Plugin
 Represented by `plugin`.
 
-### onLoad
-The plugin has been loaded.
+### `plugin.onLoad(callback: function)`
+Called when the plugin has been loaded.
 
 Example: 
 ```lua
@@ -20,8 +20,8 @@ plugin.onLoad(function()
 end)
 ```
 
-### onEnable
-The plugin has been enabled.
+### `plugin.onEnable(callback: function)`
+Called when the plugin has been enabled.
 
 Example:
 ```lua
@@ -30,8 +30,8 @@ plugin.onEnable(function()
 end)
 ```
 
-### onDisable
-Plugin has been disabled.
+### `plugin.onDisable(callback: function)`
+Called when the plugin has been disabled.
 
 Example:
 ```lua
@@ -40,7 +40,7 @@ plugin.onDisable(function()
 end)
 ```
 
-### addCommand       
+### `plugin.addCommand(options: [Command Options](Commands#command-options), callback: function)`: [Command](Commands#command)
 Add a command.
 More information can be found [here](Commands).
 
@@ -51,7 +51,7 @@ local testCommand = plugin.addCommand({name="hello",description="Hello world"}, 
 end)
 ```
 
-### registerEvent  
+### `plugin.registerEvent(event: string, callback: function)`
 Register an event.
 More information can be found [here](Events).
 
@@ -62,7 +62,7 @@ plugin.registerEvent("BlockBreakEvent", function(e)
 end)
 ```
 
-### getServer         
+### `plugin.getServer()`: [org.bukkit.Server](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Server.html)
 Returns the server object.
 This is the same as `Bukkit.getServer()` in Java.
 
@@ -71,7 +71,7 @@ Example:
 local server = plugin.getServer()
 ```
 
-### isNaggable        
+### `plugin.isNaggable()`: boolean  
 Returns true if the plugin is able to nag to the log or false if otherwise.
 
 Example:
@@ -81,7 +81,7 @@ if plugin.isNaggable() then
 end
 ```
 
-### setNaggable     
+### `plugin.setNaggable(nag: boolean)`
 Set the nagging state.
 
 Example:
@@ -89,10 +89,10 @@ Example:
 plugin.setNaggable(true)
 ```
 
-### exportResource    
+### `plugin.exportResource(path: string, replace: boolean)`:
 Export a resource from inside of the plugin workspace to the plugin's data folder.
 
-### getStorageObject  
+### `plugin.getStorageObject(file: string)`:
 Get a YAML or JSON storage file.
 More information can be found [here](Storage).
 
@@ -123,7 +123,7 @@ logger.info("Message")
 ```
 
 ### warn
-Log information to the console at the warn level.
+Log information to the console at the warning level.
 
 Example:
 ```lua
