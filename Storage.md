@@ -41,8 +41,4 @@ plugin.registerEvent("PlayerJoinEvent", function(event)
     -- Set the join message based on the config value
     event:setJoinMessage(string.format(pluginConfig:getValue("join-message"), event:getPlayer():getDisplayName()))
 end)
-
--- Placeholder
-function joinMessageSetup() 
-end
 ```
