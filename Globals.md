@@ -6,7 +6,6 @@ Globals are resources that can be accessed at any time from anywhere inside of y
 | [plugin](Globals#plugin) | Plugin control
 | [logger](Globals#logger) | Console logging
 | [util](Globals#utilities) | Lua utilities
-| [config](Globals#config) | Configuration files
 
 # Global Functions
 Functions for importing Lua modules and creating new instances also allow the use of various placeholders that can cut down on development time and create a more organized environment. Pound symbols `#` inserted in parameter strings are replaced with `nz.co.jammehcow.lukkit.environment` and dollar signs `$` with `org.bukkit`.
@@ -144,4 +143,32 @@ logger.debug("Message")
 ## Utilities
 Represented by `util`.
 
-More information coming soon.
+### `util.getTableFromList(list: java.util.Collection|java.util.stream.Stream)`: table
+Convert a Java Collection or Stream into a Lua table
+
+### `util.getTableFromArray(array: array)`: table
+Convert a Java Array into a Lua table
+
+### `util.getTableFromMap(map: java.util.Map)`: table
+Convert a Java Map into a Lua table
+
+### `util.getTableLength(table: table)`: int
+Get the amount of keys in a table
+
+### `util.runAsync(func: function, delay: int)`
+Run a function async, with a delay in ms
+
+### `util.runDelayed(func: function, delay: int)`
+Run a function sync, with a delay in ms
+
+### `util.getClass(class: string)`: java.lang.Class
+Get a Java class from its package and name (ie `java.io.File`)
+
+### `util.getSkullMeta(item: org.bukkit.inventory.ItemStack)`: [SkullWrapper](Wrappers#Skull)
+Get the skull meta from an ItemStack
+
+### `util.getBannerMeta(item: org.bukkit.inventory.ItemStack)`: [BannerWrapper](Wrappers#Banner)
+Get the banner meta from an ItemStack
+
+### `util.parseItemStack(item: org.bukkit.inventory.ItemStack)`: [ItemStackWrapper](Wrappers#ItemStack)
+Convert an ItemStack userdata into a table
