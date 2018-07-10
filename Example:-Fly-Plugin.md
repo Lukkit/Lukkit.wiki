@@ -3,7 +3,7 @@ This plugin allows users with the permission node `lukkit.command.fly` to fly wh
 ## Code
 ### plugin.yml
 ```yaml
-name: Fly Plugin
+name: Fly-Plugin
 author: AL_1
 version: "1.3"
 description: A plugin to let players fly!
