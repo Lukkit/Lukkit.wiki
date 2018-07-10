@@ -1,1 +1,1 @@
-If you need help, be sure to join the development team on [Discord](https://dev.theartex.net/discord/).
+If you need help, be sure to join the development team on [Discord](https://discord.gg/2TqbhpB).
