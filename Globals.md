@@ -98,20 +98,7 @@ plugin.setNaggable(true)
 Export a resource from inside of the plugin workspace to the plugin's data folder.
 
 ### `plugin.getStorageObject(file: string)` : [StorageObject](Storage#storageobject)
-Read a YAML or JSON storage file. More information on storage files can be found [here](Storage).
-```lua
-pluginConfig = plugin.getStorageObject("config.yml")
-
-plugin.onEnable(function()
-    if pluginConfig:setDefaultValue("join-message", "§a%s joined the game!") then
-        pluginConfig:save()
-    end
-end)
-
-plugin.registerEvent("PlayerJoinEvent", function(event)
-    event:setJoinMessage(string.format(pluginConfig:getValue("join-message"), event:getPlayer():getDisplayName()))
-end)
-```
+Read a YAML or JSON storage file. More information and examples on storage files can be found [here](Storage).
 
 ## Log
 Represented by `logger`.
