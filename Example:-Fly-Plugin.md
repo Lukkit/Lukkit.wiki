@@ -1,4 +1,4 @@
-This plugin allows users with the permission node `lukkit.command.fly` to fly when they run the `/fly` command. The plugin starts off by importing the chat color wrapper so that it can use colors in messages. Then it creates the fly command. In the command it first checks if the sender is a player, because only players are able to fly, then checks if they are already flying. If so then then fly is turned off, otherwise it is turned on. More info is explained in the code.
+This plugin allows users with the permission node `lukkit.command.fly` to fly when they run the `/fly` command. The plugin starts off by importing the chat color wrapper so that it can use colors in messages. Then it creates the fly command. In the command, it first checks if the sender is a player because only players are able to fly, then checks if they are already flying. If so then fly is turned off, otherwise, it is turned on. More info is explained in the code.
 
 ## Code
 ### plugin.yml
