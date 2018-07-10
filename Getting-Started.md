@@ -1,5 +1,5 @@
 ## Installing Lukkit
-Download the latest version of Lukkit. The most recent beta build can be downloaded from Google Drive [here](https://drive.google.com/uc?id=1TIHkS9WdDZPzkn-rB_nByJnztJbVY8vx&export=download). Once Lukkit v2.0 has been fully released, Google Drive will no longer be used and a new download link will become available. After downloading Lukkit, place the jar file in your plugins folder.
+Download the latest version of Lukkit. Release builds can be downloaded from the [Spigot resource page](https://www.spigotmc.org/resources/lukkit.32599/), or [directly](https://as1.al1l.com/Lukkit/Lukkit-2.0.jar). The most recent beta build can be downloaded from Google Drive [here](https://drive.google.com/uc?id=1TIHkS9WdDZPzkn-rB_nByJnztJbVY8vx&export=download). After downloading Lukkit, place the jar file in your plugins folder.
 
 ## Creating a Lukkit Plugin
 Create a folder inside of your plugins folder. You can name this folder whatever you like as long as it has the `.lkt` extension. For example, `MyFirstLukkitPlugin.lkt` would be a great name to start with. Inside of the folder you have just created, create two more new files named `main.lua` and `plugin.yml`. These files will be used to control and configure your Lukkit plugin.
