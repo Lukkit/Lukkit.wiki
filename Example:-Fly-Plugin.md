@@ -20,7 +20,7 @@ local flyCommand = plugin.addCommand({name="fly", permission="lukkit.command.fly
     local sender = cmd.getSender()
     -- Make sure it's a player sending the command
     if not cmd.isPlayerSender() then
-        sender:sendMessage(color.DARK_RED .. "ONly players can fly, silly!")
+        sender:sendMessage(color.DARK_RED .. "Only players can fly, silly!")
         return
     end
     
