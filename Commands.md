@@ -8,7 +8,7 @@ Commands can be created using the [plugin.addCommand()](Globals#addcommand) meth
 | [CommandEvent](#commandevent) | Table passed when a command is executed
 | [Examples](#examples) | Examples of basic commands
 
-# Command Options
+## Command Options
 The command options table is the first required parameter of the [plugin.addCommand()](Globals#addcommand) method and the following is a list of specifications that can be made for the command options table.
 
 | Specification | Description
@@ -24,7 +24,7 @@ The command options table is the first required parameter of the [plugin.addComm
 
 \* = required
 
-# CommandEvent
+## CommandEvent
 The command event is passed through the callback function of the [plugin.addCommand()](Globals#addcommand) method. This event has certain properties that can help you when creating the function of your command. This even is known as `commandEvent` in the [examples](#examples) below. Look there to see how it is used.
 
 - ### `commandEvent.isPlayerSender()`: boolean
@@ -48,7 +48,7 @@ Returns the arguments of the command.
 - ### `commandEvent.getCommand()`: string
 Returns the name of the command.
 
-# Examples
+## Examples
 The following are basic examples of commands, command options and the CommandEvent and how each can be used. Please note that, in each of these examples, the value returned from [commandEvent.getSender()](#commandeventgetsender-orgbukkitcommandcommandsender) is a player.
 
 ### Command Options
