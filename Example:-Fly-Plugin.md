@@ -13,7 +13,7 @@ main: main.lua
 ### main.lua
 ```lua
 -- Imports
-color = newInstance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
+color = new_instance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
 
 -- A simple fly command
 local flyCommand = plugin.addCommand({name="fly", permission="lukkit.command.fly"}, function(cmd)
