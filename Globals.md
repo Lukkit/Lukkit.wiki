@@ -22,10 +22,10 @@ Import an enum or static class from Java into the current script.
 local material = import("$.Material")
 ```
 
-### `new_instance(class: string, args: array)` : Java object
+### `newInstance(class: string, args: array)` : Java object
 Create a new instance of an object from Java.
 ```lua
-color = new_instance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
+color = newInstance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
 plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
 ```
 
