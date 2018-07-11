@@ -25,7 +25,7 @@ local material = import("$.Material")
 ### `new_instance(class: string, args: array)` : Java object
 Create a new instance of an object from Java.
 ```lua
-color = newInstance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
+color = new_instance("#.wrappers.ChatColorWrapper", {plugin.getPlugin()})
 plugin.getServer():broadcastMessage(color.GOLD .. "Hello world!")
 ```
 
