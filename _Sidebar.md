@@ -1,1 +1,1 @@
-If you need help, be sure to join the development team on [Discord](https://discord.gg/2TqbhpB).
+If you need help, be sure to join the development team on [Discord](https://discord.gg/bfcH2gv).
