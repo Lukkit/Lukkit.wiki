@@ -1,0 +1,1 @@
+This wiki is no longer updated please visit https://docs.lukkit.net for the most recent edits.
